@@ -1,12 +1,6 @@
-# Fullstack AI-Driven Delivery Dashboard with Profiling & Analytics
+# Warehouse Inventory Management
 
 ## 📌 Overview  
-The **Fullstack AI-Driven Delivery Dashboard** is a multi-service platform designed for **driver, mechanic, and helper profiling** with integrated **AI-powered analytics**. It includes a **Laravel backend API**, **Next.js frontend UI**, a **Flask AI microservice**, and **Metabase dashboards** for visual analytics — all orchestrated via Docker.
-
-<img width="2310" height="1414" alt="image" src="https://github.com/user-attachments/assets/470c4d02-b0e2-4fc4-97c7-182a66e07dc1" />
-<img width="1910" height="1186" alt="image" src="https://github.com/user-attachments/assets/02483ac2-1bfa-4952-a35f-bbc12554462c" />
-
-
 
 The system tracks:  
 - Real-time inventory tracking via barcode/RFID scans
